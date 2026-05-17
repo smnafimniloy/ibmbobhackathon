@@ -1,0 +1,30 @@
+{
+  "name": "debug-assistant-web",
+  "version": "1.0.0",
+  "description": "AI-powered debugging assistant with code execution and history tracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "start:enhanced": "npx http-server -p 8080 -o /index-enhanced.html",
+    "build:extension": "cd vscode-extension && npm install && npm run package",
+    "serve": "python -m http.server 8080",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "debug",
+    "error-analysis",
+    "ai",
+    "code-assistant",
+    "debugging-tool"
+  ],
+  "author": "Debug Assistant Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/debug-assistant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/debug-assistant/issues"
+  },
+  "homepage": "https://github.com/yourusername/debug-assistant#readme"
+}

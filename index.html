@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Debugging Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Code Debugging Assistant</h1>
+            <p class="subtitle">Paste your error log and code to get instant debugging help</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="errorLog">
+                        <span class="label-icon">⚠️</span>
+                        Error Log / Error Message
+                    </label>
+                    <textarea 
+                        id="errorLog" 
+                        placeholder="Paste your error message or stack trace here...&#10;&#10;Example:&#10;TypeError: Cannot read property 'length' of undefined&#10;    at processArray (app.js:15:20)"
+                        rows="8"
+                    ></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="codeInput">
+                        <span class="label-icon">💻</span>
+                        Your Code
+                    </label>
+                    <textarea 
+                        id="codeInput" 
+                        placeholder="Paste the code where the error occurred...&#10;&#10;Example:&#10;function processArray(arr) {&#10;    return arr.length > 0;&#10;}"
+                        rows="12"
+                    ></textarea>
+                </div>
+
+                <div class="language-selector">
+                    <label for="language">Programming Language:</label>
+                    <select id="language">
+                        <option value="javascript">JavaScript</option>
+                        <option value="python">Python</option>
+                        <option value="java">Java</option>
+                        <option value="csharp">C#</option>
+                        <option value="php">PHP</option>
+                        <option value="ruby">Ruby</option>
+                        <option value="go">Go</option>
+                        <option value="rust">Rust</option>
+                        <option value="typescript">TypeScript</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <button id="analyzeBtn" class="analyze-btn">
+                    <span class="btn-icon">🔎</span>
+                    Analyze & Debug
+                </button>
+            </div>
+
+            <div id="resultSection" class="result-section hidden">
+                <div class="result-header">
+                    <h2>📋 Analysis Results</h2>
+                    <button id="copyBtn" class="copy-btn" title="Copy to clipboard">
+                        <span>📋</span> Copy
+                    </button>
+                </div>
+                <div id="resultContent" class="result-content"></div>
+            </div>
+
+            <div class="examples-section">
+                <h3>📚 Try Example Errors</h3>
+                <div class="examples-grid">
+                    <button class="example-btn" data-example="null-reference">
+                        Null Reference Error
+                    </button>
+                    <button class="example-btn" data-example="undefined-variable">
+                        Undefined Variable
+                    </button>
+                    <button class="example-btn" data-example="syntax-error">
+                        Syntax Error
+                    </button>
+                    <button class="example-btn" data-example="type-error">
+                        Type Error
+                    </button>
+                    <button class="example-btn" data-example="index-error">
+                        Index Out of Bounds
+                    </button>
+                    <button class="example-btn" data-example="async-error">
+                        Async/Promise Error
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ for developers | Supports multiple programming languages</p>
+        </footer>
+    </div>
+
+    <script src="debugger.js"></script>
+    <script src="ai-service.js"></script>
+    <script src="sandbox.js"></script>
+    <script src="history.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
